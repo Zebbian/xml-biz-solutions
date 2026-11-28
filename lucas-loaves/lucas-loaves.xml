@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="lucas-loaves.css"?>
+<!DOCTYPE bakery SYSTEM "lucas-loaves.dtd" [
+    <!-- Internal entities (declared here so every browser can resolve them) -->
+    <!ENTITY business  "Luca&#8217;s Loaves">
+    <!ENTITY slogan    "Handmade sourdough, baked fresh every morning">
+    <!ENTITY sourdough "Sourdough">
+    <!ENTITY copy      "&#169;">
+    <!ENTITY year      "2026">
+]>
+<bakery lang="en-AU" xmlns:html="http://www.w3.org/1999/xhtml">
+
+    <!-- Fix 1: browser tab title | Fix 2: mobile viewport (iteration 5) -->
+    <pageInfo>
+        <html:title>&business; - Handmade Sourdough</html:title>
+        <html:meta name="viewport" content="width=device-width, initial-scale=1"/>
+    </pageInfo>
+
+    <business>
+        <name>&business;</name>
+        <slogan>&slogan;</slogan>
+    </business>
+
+    <media>
+        <html:img src="media/bread.gif" alt="Animated loaf of freshly baked sourdough bread with rising steam"/>
+        <soundLabel>Press play: the sound of a crusty loaf being sliced</soundLabel>
+        <html:audio controls="controls">
+            <html:source src="media/bread.mp3" type="audio/mpeg"/>
+            Your browser does not support the audio element.
+        </html:audio>
+    </media>
+
+    <products>
+        <heading>Our Loaves</heading>
+        <product id="P01" flour="white">
+            <name>&sourdough; White</name>
+            <price currency="AUD">7.00</price>
+            <description>Our standard sourdough</description>
+        </product>
+        <product id="P02" flour="rye">
+            <name>&sourdough; Rye</name>
+            <price currency="AUD">8.00</price>
+            <description>Sourdough created with 50% rye flour</description>
+        </product>
+        <product id="P03" flour="spelt">
+            <name>&sourdough; Spelt</name>
+            <price currency="AUD">9.00</price>
+            <description>Sourdough created with 100% spelt flour.</description>
+        </product>
+        <product id="P04" flour="mixed">
+            <name>&sourdough; Seeded</name>
+            <price currency="AUD">9.50</price>
+            <description>Sourdough including a mixture of yummy seeds.</description>
+        </product>
+    </products>
+
+    <footer>&copy; &year; &business; - All prices in Australian dollars</footer>
+
+</bakery>

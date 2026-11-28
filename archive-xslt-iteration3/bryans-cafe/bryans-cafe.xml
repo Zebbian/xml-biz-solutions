@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="bryans-cafe.xsl"?>
+<!DOCTYPE cafe SYSTEM "bryans-cafe.dtd" [
+    <!-- Internal entities (declared here so every browser can resolve them) -->
+    <!ENTITY business "Bryan&#8217;s Caf&#233;">
+    <!ENTITY slogan   "Fresh, wholesome lunches made to order">
+    <!ENTITY hours    "Lunch served Monday to Friday, 11:30am &#8211; 3:00pm">
+    <!ENTITY salad    "salad">
+    <!ENTITY copy     "&#169;">
+    <!ENTITY year     "2026">
+]>
+<cafe lang="en-AU">
+
+    <business>
+        <name>&business;</name>
+        <slogan>&slogan;</slogan>
+        <hours>&hours;</hours>
+    </business>
+
+    <media>
+        <animation src="media/food.gif" alt="Animated plate of fresh lunch food"/>
+        <sound src="media/food.mp3" type="audio/mpeg" label="Sounds of a busy cafe kitchen"/>
+    </media>
+
+    <menu type="lunch">
+        <title>Lunch Menu</title>
+
+        <dish id="D01" dietary="vegetarian">
+            <name>Beetroot and feta &salad;</name>
+            <price currency="AUD">15.00</price>
+            <description>Suitable for vegetarians, made with fresh beetroot</description>
+        </dish>
+        <dish id="D02">
+            <name>Sourdough Rye Sandwich</name>
+            <price currency="AUD">18.00</price>
+            <description>Cheese and &salad; sandwich made with organic, sourdough rye bread</description>
+        </dish>
+        <dish id="D03">
+            <name>Spinach Pie and Salad</name>
+            <price currency="AUD">20.00</price>
+            <description>Tasty pie with &salad;</description>
+        </dish>
+        <dish id="D04">
+            <name>Feta pancakes with &salad;</name>
+            <price currency="AUD">19.50</price>
+            <description>Tasty pancake filled with feta and &salad;.</description>
+        </dish>
+    </menu>
+
+    <footer>&copy; &year; &business; - All prices in Australian dollars</footer>
+
+</cafe>

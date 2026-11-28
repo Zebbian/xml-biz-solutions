@@ -1,0 +1,53 @@
+<!-- ==========================================================
+     Luca's Loaves - Document Type Definition
+     Defines the structure of lucas-loaves.xml
+     ========================================================== -->
+
+<!-- Root element (declares the XHTML namespace used for the gif and audio) -->
+<!ELEMENT bakery (pageInfo, business, media, products, footer)>
+<!ATTLIST bakery
+    lang        CDATA  #REQUIRED
+    xmlns:html  CDATA  #FIXED "http://www.w3.org/1999/xhtml">
+
+<!-- Page information (not displayed): tab title + mobile viewport -->
+<!ELEMENT pageInfo   (html:title, html:meta)>
+<!ELEMENT html:title (#PCDATA)>
+<!ELEMENT html:meta  EMPTY>
+<!ATTLIST html:meta
+    name     CDATA  #REQUIRED
+    content  CDATA  #REQUIRED>
+
+<!-- Business details -->
+<!ELEMENT business (name, slogan)>
+<!ELEMENT name     (#PCDATA)>
+<!ELEMENT slogan   (#PCDATA)>
+
+<!-- Multimedia: animated gif + label + sound (XHTML elements so every browser renders them) -->
+<!ELEMENT media (html:img, soundLabel, html:audio)>
+<!ELEMENT html:img EMPTY>
+<!ATTLIST html:img
+    src  CDATA  #REQUIRED
+    alt  CDATA  #REQUIRED>
+<!ELEMENT soundLabel (#PCDATA)>
+<!ELEMENT html:audio (#PCDATA | html:source)*>
+<!ATTLIST html:audio
+    controls  (controls)  #REQUIRED>
+<!ELEMENT html:source EMPTY>
+<!ATTLIST html:source
+    src   CDATA  #REQUIRED
+    type  CDATA  #REQUIRED>
+
+<!-- Product list: a heading and one or more products -->
+<!ELEMENT products (heading, product+)>
+<!ELEMENT heading  (#PCDATA)>
+<!ELEMENT product  (name, price, description)>
+<!ATTLIST product
+    id     ID                        #REQUIRED
+    flour  (white|rye|spelt|mixed)   #REQUIRED>
+<!ELEMENT price       (#PCDATA)>
+<!ATTLIST price
+    currency  CDATA  #REQUIRED>
+<!ELEMENT description (#PCDATA)>
+
+<!-- Footer -->
+<!ELEMENT footer (#PCDATA)>

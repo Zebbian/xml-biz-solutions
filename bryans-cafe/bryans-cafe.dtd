@@ -1,0 +1,57 @@
+<!-- ==========================================================
+     Bryan's Cafe - Document Type Definition
+     Defines the structure of bryans-cafe.xml
+     ========================================================== -->
+
+<!-- Root element (declares the XHTML namespace used for the gif and audio) -->
+<!ELEMENT cafe (pageInfo, business, media, menu, footer)>
+<!ATTLIST cafe
+    lang        CDATA  #REQUIRED
+    xmlns:html  CDATA  #FIXED "http://www.w3.org/1999/xhtml">
+
+<!-- Page information (not displayed): tab title + mobile viewport -->
+<!ELEMENT pageInfo   (html:title, html:meta)>
+<!ELEMENT html:title (#PCDATA)>
+<!ELEMENT html:meta  EMPTY>
+<!ATTLIST html:meta
+    name     CDATA  #REQUIRED
+    content  CDATA  #REQUIRED>
+
+<!-- Business details -->
+<!ELEMENT business (name, slogan, hours)>
+<!ELEMENT name     (#PCDATA)>
+<!ELEMENT slogan   (#PCDATA)>
+<!ELEMENT hours    (#PCDATA)>
+
+<!-- Multimedia: animated gif + label + sound (XHTML elements so every browser renders them) -->
+<!ELEMENT media (html:img, soundLabel, html:audio)>
+<!ELEMENT html:img EMPTY>
+<!ATTLIST html:img
+    src  CDATA  #REQUIRED
+    alt  CDATA  #REQUIRED>
+<!ELEMENT soundLabel (#PCDATA)>
+<!ELEMENT html:audio (#PCDATA | html:source)*>
+<!ATTLIST html:audio
+    controls  (controls)  #REQUIRED>
+<!ELEMENT html:source EMPTY>
+<!ATTLIST html:source
+    src   CDATA  #REQUIRED
+    type  CDATA  #REQUIRED>
+
+<!-- Lunch menu: a title and one or more dishes -->
+<!ELEMENT menu (title, dish+)>
+<!ATTLIST menu
+    type  (breakfast|lunch|dinner)  #REQUIRED>
+<!ELEMENT title (#PCDATA)>
+
+<!ELEMENT dish (name, price, description)>
+<!ATTLIST dish
+    id       ID            #REQUIRED
+    dietary  (vegetarian)  #IMPLIED>
+<!ELEMENT price       (#PCDATA)>
+<!ATTLIST price
+    currency  CDATA  #REQUIRED>
+<!ELEMENT description (#PCDATA)>
+
+<!-- Footer -->
+<!ELEMENT footer (#PCDATA)>

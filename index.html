@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>IT Biz Solutions - XML Client Documents</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #f3f4f6; color: #1f2937; }
+        header { background: #1f2937; color: #fff; text-align: center; padding: 2.5rem 1rem; }
+        header h1 { margin: 0; }
+        header p { margin: 0.5rem 0 0; opacity: 0.8; }
+        main { max-width: 860px; margin: 2rem auto; padding: 0 1rem; display: grid; gap: 1.25rem;
+               grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+        a.card { display: block; background: #fff; border-radius: 12px; padding: 1.25rem; color: inherit;
+                 text-decoration: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-top: 6px solid; transition: transform .2s; }
+        a.card:hover { transform: translateY(-4px); }
+        a.card img { width: 100%; border-radius: 8px; }
+        a.card h2 { margin: 0.75rem 0 0.25rem; }
+        .bakery { border-color: #8b5a2b; }
+        .cafe { border-color: #2f6b3a; }
+        .files { font-size: .9rem; color: #6b7280; }
+        footer { text-align: center; font-size: .85rem; color: #6b7280; padding: 1rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>IT Biz Solutions</h1>
+        <p>XML client documents: XML + DTD + CSS, with an animated GIF and sound</p>
+    </header>
+    <main>
+        <a class="card bakery" href="lucas-loaves/lucas-loaves.xml">
+            <img src="lucas-loaves/media/bread.gif" alt="Animated loaf of bread">
+            <h2>Luca&#8217;s Loaves</h2>
+            <p>Handmade sourdough product list.</p>
+            <p class="files">lucas-loaves.xml &middot; .dtd &middot; .css</p>
+        </a>
+        <a class="card cafe" href="bryans-cafe/bryans-cafe.xml">
+            <img src="bryans-cafe/media/food.gif" alt="Animated plate of salad">
+            <h2>Bryan&#8217;s Caf&eacute;</h2>
+            <p>Lunch menu with vegetarian badges.</p>
+            <p class="files">bryans-cafe.xml &middot; .dtd &middot; .css</p>
+        </a>
+    </main>
+    <footer>Assessment 6 &ndash; XML document development</footer>
+</body>
+</html>

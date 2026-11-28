@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="lucas-loaves.xsl"?>
+<!DOCTYPE bakery SYSTEM "lucas-loaves.dtd" [
+    <!-- Internal entities (declared here so every browser can resolve them) -->
+    <!ENTITY business  "Luca&#8217;s Loaves">
+    <!ENTITY slogan    "Handmade sourdough, baked fresh every morning">
+    <!ENTITY sourdough "Sourdough">
+    <!ENTITY copy      "&#169;">
+    <!ENTITY year      "2026">
+]>
+<bakery lang="en-AU">
+
+    <business>
+        <name>&business;</name>
+        <slogan>&slogan;</slogan>
+    </business>
+
+    <media>
+        <animation src="media/bread.gif" alt="Animated loaf of freshly baked sourdough bread"/>
+        <sound src="media/bread.mp3" type="audio/mpeg" label="Sound of a crusty loaf being sliced"/>
+    </media>
+
+    <products>
+        <product id="P01" flour="white">
+            <name>&sourdough; White</name>
+            <price currency="AUD">7.00</price>
+            <description>Our standard sourdough</description>
+        </product>
+        <product id="P02" flour="rye">
+            <name>&sourdough; Rye</name>
+            <price currency="AUD">8.00</price>
+            <description>Sourdough created with 50% rye flour</description>
+        </product>
+        <product id="P03" flour="spelt">
+            <name>&sourdough; Spelt</name>
+            <price currency="AUD">9.00</price>
+            <description>Sourdough created with 100% spelt flour.</description>
+        </product>
+        <product id="P04" flour="mixed">
+            <name>&sourdough; Seeded</name>
+            <price currency="AUD">9.50</price>
+            <description>Sourdough including a mixture of yummy seeds.</description>
+        </product>
+    </products>
+
+    <footer>&copy; &year; &business; - All prices in Australian dollars</footer>
+
+</bakery>
